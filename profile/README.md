@@ -9,7 +9,6 @@
 
 [![Design system][design-shield]][design-link]
 [![Deployment guide][wiki-shield]][wiki-link]
-[![MIT][license-shield]][license-link]
 
 </div>
 
@@ -44,6 +43,4 @@ IvyLabs builds **BostonIvy**, a to-do and project manager that AI agents plan fo
 [design-shield]: https://img.shields.io/badge/design-design.ivylabs.app-3a7d4f?labelColor=black&style=flat-square
 [wiki-link]: https://wiki.ivylabs.app
 [wiki-shield]: https://img.shields.io/badge/deploy-wiki.ivylabs.app-3a7d4f?labelColor=black&style=flat-square
-[license-link]: https://opensource.org/license/mit
-[license-shield]: https://img.shields.io/badge/license-MIT-3a7d4f?labelColor=black&style=flat-square
 [back-to-top]: https://img.shields.io/badge/-BACK_TO_TOP-151515?style=flat-square
